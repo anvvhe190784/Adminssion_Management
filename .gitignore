@@ -22,6 +22,10 @@ build/
 .DS_Store
 Thumbs.db
 
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
 # Local reference documents
 *.docx
-*.html
+Kien_thuc_DevOps_Study.html

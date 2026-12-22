@@ -70,13 +70,16 @@ A single Gradle multi-module monorepo was chosen to keep dependency versions syn
 - **Docker & Docker Compose**
 - No global Gradle installation required (uses `./gradlew` / `.\gradlew.bat`).
 
-### Step 1: Build & Test All 10 Modules
+### Step 1: Build & Test Backend (10 Modules) & Frontend (React/Vite)
 ```bash
 # Linux / macOS
 ./gradlew clean test build --no-daemon
 
 # Windows PowerShell
 .\gradlew.bat clean test build --no-daemon
+
+# Frontend local dev (proxies /api -> http://localhost:8080)
+cd frontend && npm install && npm run dev
 ```
 
 ### Step 2: Configure Environment Secrets

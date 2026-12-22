@@ -1,0 +1,73 @@
+/* Archival Ledger Design Tokens — synced with Stitch DESIGN.md (projects/13648098062426411734) */
+:root {
+  /* Brand & Institutional Accents */
+  --primary: #7f1d1d;
+  --primary-hover: #651414;
+  --on-primary: #ffffff;
+  --primary-container: #fee2e2;
+  --on-primary-container: #5f030a;
+
+  --secondary: #895200;
+  --on-secondary: #ffffff;
+  --secondary-container: #fef3c7;
+  --on-secondary-container: #683d00;
+
+  --tertiary: #00313e;
+
+  /* Archival Cream Surfaces */
+  --bg: #fbf9f6;
+  --surface: #ffffff;
+  --surface-low: #f6f2ec;
+  --surface-mid: #efe9e0;
+  --surface-high: #e7dfd3;
+
+  /* Ink & Borders */
+  --ink: #1f1b17;
+  --ink-secondary: #575049;
+  --ink-muted: #6e665e;
+  --outline: #7d756d;
+  --outline-variant: #d9cfc3;
+
+  /* Semantic Statuses */
+  --success: #166534;
+  --success-bg: #dcfce7;
+  --on-success-container: #14532d;
+
+  --warning: #92400e;
+  --warning-bg: #fef3c7;
+  --on-warning-container: #78350f;
+
+  --info: #1e40af;
+  --info-bg: #dbeafe;
+  --on-info-container: #1e3a8a;
+
+  --error: #ba1a1a;
+  --error-bg: #ffdad6;
+  --on-error-container: #93000a;
+
+  /* Typography */
+  --font-display: 'Merriweather', Georgia, serif;
+  --font-sans: 'IBM Plex Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Cascadia Code', 'Consolas', monospace;
+
+  /* Spacing & Shape (4px grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --nav-h: 64px;
+  --trace-h: 44px;
+}
