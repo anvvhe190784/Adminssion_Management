@@ -1,0 +1,12 @@
+rootProject.name = 'admission-management'
+
+include 'common-lib'
+include 'eureka-server'
+include 'config-server'
+include 'api-gateway'
+include 'applicant-service'
+include 'program-service'
+include 'application-service'
+include 'document-service'
+include 'review-service'
+include 'notification-service'
